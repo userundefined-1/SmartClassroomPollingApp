@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme colors -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryVariant">#3700B3</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#03DAC6</color>
+    <color name="colorOnSecondary">#000000</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorOnBackground">#000000</color>
+
+    <!-- Dark theme colors -->
+    <color name="darkBackground">#121212</color>
+    <color name="darkOnBackground">#FFFFFF</color>
+
+    <!-- Extra colors for ResultActivity ProgressBar -->
+    <color name="resultProgress">#03DAC6</color>
+</resources>

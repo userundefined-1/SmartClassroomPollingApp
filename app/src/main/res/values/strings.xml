@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Smart Classroom Polling App</string>
+    <string name="hint_question">Enter Question</string>
+    <string name="hint_option1">Option 1</string>
+    <string name="hint_option2">Option 2</string>
+    <string name="btn_create">Create Poll</string>
+    <string name="btn_vote">Vote</string>
+    <string name="btn_result">View Results</string>
+    <string name="btn_submit_vote">Submit Vote</string>
+    <string name="btn_save">Save Poll</string>
+    <string name="toast_fill_all">Please fill all fields</string>
+    <string name="toast_poll_saved">Poll Saved</string>
+    <string name="toast_vote_submitted">Vote Submitted</string>
+    <string name="toast_select_option">Select an option</string>
+    <string name="poll_result">%1$s - %2$d votes</string>
+</resources>

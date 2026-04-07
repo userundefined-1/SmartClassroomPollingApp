@@ -1,0 +1,43 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground">
+
+    <EditText
+        android:id="@+id/etQuestion"
+        android:hint="@string/hint_question"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorOnBackground"
+        android:backgroundTint="?attr/colorPrimary"
+        android:layout_marginTop="10dp"/>
+
+    <EditText
+        android:id="@+id/etOption1"
+        android:hint="@string/hint_option1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorOnBackground"
+        android:backgroundTint="?attr/colorPrimary"
+        android:layout_marginTop="10dp"/>
+
+    <EditText
+        android:id="@+id/etOption2"
+        android:hint="@string/hint_option2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorOnBackground"
+        android:backgroundTint="?attr/colorPrimary"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnSave"
+        android:text="@string/btn_save"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="?attr/colorPrimary"
+        android:textColor="?attr/colorOnPrimary"
+        android:layout_marginTop="10dp"/>
+</LinearLayout>
